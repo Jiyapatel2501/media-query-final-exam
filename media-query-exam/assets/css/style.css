@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+:root{
+    --white:#fff;
+    --black:#000;
+    --desc-color:#C2C2C2;
+    --primary-color:#4024CE
+}
+.col-1{width:8.33%;}
+.col-2{width:16.67%;}
+.col-3{width:25%;}
+.col-4{width:33.33%;}
+.col-5{width:41.67%;}
+.col-6{width:50%;}
+.col-7{width:58.33%;}
+.col-8{width:66.67;}
+.col-9{width:75%;}
+.col-10{width:83.33%;}
+.col-11{width:91.67%;}
+.col-12{width:100%;}
+
+.container{
+    max-width: 1320px;
+    margin: auto;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.justify-between{
+    justify-content: space-between;
+}
+.align-center{
+    align-items: center;
+}
+.justify-center{
+    justify-content: center;
+}
+.justify-around{
+    justify-content: space-around;
+}
+.gap-20{
+    gap: 20px;
+}
+.gap-50{
+    gap: 50px;
+}
+.text-center{
+    text-align: center;
+}
+.margin-auto{
+    margin: auto;
+}
+header{
+    background-color: black;
+}
+.menu,.category{
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+}
+.logo{
+    font-size: 25px;
+}
+.navigation{
+    font-size: 17px;
+}
+.navigation ul li:hover,.category ul li:hover,.social-icon span{
+    cursor: pointer;
+    scale: 1.04;
+}
+.category{
+    background-color: #391EFE;
+    padding: 27px 0;
+    font-size: 17px;
+}
+.more{
+    font-size: 20px;
+}
+nav{
+    padding: 20px 0;
+    color:var(--desc-color) ;
+}
+.hero-banner{
+    background-color: #282A37;
+    color: white;
+}
+.hero-content h1{
+    font-size: 44px;
+}
+.hero-content p{
+    font-size: 13px;
+    margin: 15px 0;
+}
+.hero-content button{
+    padding: 10px 15px;
+    font-size: 12px;
+    border:2px solid var(--primary-color) ;
+    background-color: transparent;
+    border-radius: 25px;
+    color: var(--white);
+    margin: 10px 0 0 0;
+}
+.other-shoes-content h2{
+    font-size: 35px;
+    margin: 20% 0 10px 0;
+}
+.other-shoes-content p{
+    color: var(--desc-color);
+    font-weight:200;
+    font-size: 18px;
+}
+.shoe-info{
+    margin: 25px 0 35px 0;
+}
+.shoes-1,.shoes-2,.shoes-3{
+    background-color: #dcdada59;
+    border-radius: 10px;
+}
+.shoe-content h4{
+    font-size: 20px;
+}
+.shoe-content p{
+    font-size: 14px;
+    color: var(--desc-color);
+    margin: 5px 0;
+}
+.shoe-content p:last-child{
+    font-size: 18px;
+    color: var(--primary-color);
+    font-weight: 900;
+    padding-bottom: 10px;
+}
+.preference{
+    color: var(--desc-color);
+    font-size: 15px;
+    margin-bottom: 10%;
+}
+footer{
+    background-color: var(--black);
+    padding: 15px 0;
+    color: var(--white);
+}
+.copyright,.service{
+    font-size: 13px;
+}
+.social-icon span{
+    font-size: 25px;
+}
+.service{
+    text-align: end;
+}
+
+
